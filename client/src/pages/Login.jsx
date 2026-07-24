@@ -1,4 +1,4 @@
-import { BarChart3, CheckCircle2, Eye, Lock, Mail, ShieldCheck } from 'lucide-react';
+import { BarChart3, CheckCircle2, Eye, EyeOff, Lock, Mail, ShieldCheck } from 'lucide-react';
 import { useState } from 'react';
 import toast from 'react-hot-toast';
 import { Link, Navigate, useNavigate } from 'react-router-dom';
@@ -8,6 +8,7 @@ import { useAuth } from '../hooks/useAuth';
 function Login() {
   const [form, setForm] = useState({ email: '', password: '' });
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [showPassword, setShowPassword] = useState(false);
   const { isAuthenticated, login } = useAuth();
   const navigate = useNavigate();
 
@@ -83,10 +84,17 @@ function Login() {
                 name="password"
                 onChange={handleChange}
                 placeholder="Password"
-                type="password"
+                type={showPassword ? 'text' : 'password'}
                 value={form.password}
               />
-              <Eye className="text-crm-muted" size={17} />
+              <button
+                aria-label={showPassword ? 'Hide password' : 'Show password'}
+                className="inline-flex shrink-0 items-center justify-center bg-transparent p-0 text-crm-muted"
+                onClick={() => setShowPassword((previous) => !previous)}
+                type="button"
+              >
+                {showPassword ? <EyeOff size={17} /> : <Eye size={17} />}
+              </button>
             </span>
           </label>
 
