@@ -37,24 +37,44 @@ CRM Full-Stack is a customer relationship management application built with Reac
 
 ## Screenshots
 
-![Landing page](docs/screenshots/landing.png)
-![Login page for internal users](docs/screenshots/login.png)
-![Admin dashboard with global CRM stats](docs/screenshots/dashboard.png)
-![Companies module](docs/screenshots/companies.png)
-![Customers module](docs/screenshots/customers.png)
-![Tasks module](docs/screenshots/tasks.png)
+| **Landing page** | **Login page for internal users** |
+| --- | --- |
+| <img src="docs/screenshots/landing.png" alt="Landing page" width="430"> | <img src="docs/screenshots/login.png" alt="Login page for internal users" width="430"> |
+
+| **Admin dashboard with global CRM stats** | **Companies module** |
+| --- | --- |
+| <img src="docs/screenshots/dashboard.png" alt="Admin dashboard with global CRM stats" width="430"> | <img src="docs/screenshots/companies.png" alt="Companies module" width="430"> |
+
+| **Customers module** | **Tasks module** |
+| --- | --- |
+| <img src="docs/screenshots/customers.png" alt="Customers module" width="430"> | <img src="docs/screenshots/tasks.png" alt="Tasks module" width="430"> |
+
 
 ### More modules
 
-![Leads module](screenshots/leads.png)
-![Products module](screenshots/products.png)
-![Orders module](screenshots/orders.png)
-![Invoices module](screenshots/invoices.png)
-![Payments module](screenshots/payments.png)
-![Reports module](screenshots/reports.png)
-![Users module (Admin only)](screenshots/users.png)
-![Employee dashboard with scoped data](screenshots/employee-dashboard.png)
-![Access denied page](screenshots/access-denied.png)
+_Captures récentes dans `docs/screenshots/`, captures des autres modules
+dans `screenshots/` (dossier historique conservé)._
+
+| **Leads module** | **Products module** |
+| --- | --- |
+| <img src="screenshots/leads.png" alt="Leads module" width="430"> | <img src="screenshots/products.png" alt="Products module" width="430"> |
+
+| **Orders module** | **Invoices module** |
+| --- | --- |
+| <img src="screenshots/orders.png" alt="Orders module" width="430"> | <img src="screenshots/invoices.png" alt="Invoices module" width="430"> |
+
+| **Payments module** | **Reports module** |
+| --- | --- |
+| <img src="screenshots/payments.png" alt="Payments module" width="430"> | <img src="screenshots/reports.png" alt="Reports module" width="430"> |
+
+| **Users module (Admin only)** | **Employee dashboard with scoped data** |
+| --- | --- |
+| <img src="screenshots/users.png" alt="Users module (Admin only)" width="430"> | <img src="screenshots/employee-dashboard.png" alt="Employee dashboard with scoped data" width="430"> |
+
+| **Access denied page** |
+| --- |
+| <img src="screenshots/access-denied.png" alt="Access denied page" width="430"> |
+
 
 ## Tech Stack
 
