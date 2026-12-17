@@ -1,4 +1,4 @@
-# CRM Full-Stack
+# CRM Full-Stack — Customer Relationship Management
 
 CRM Full-Stack is a customer relationship management application built with React + Vite on the frontend, Node.js + Express on the backend, and MySQL + mysql2 in the database. It provides an internal workspace for managing companies, customers, leads, products, orders, invoices, payments, tasks, reports, notifications, users, and dashboard analytics.
 
