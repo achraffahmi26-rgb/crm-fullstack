@@ -38,3 +38,9 @@ temp/
 *.temp
 *.bak
 *.swp
+
+# Secrets / local DB
+*.pem
+*.key
+*.db
+*.sqlite*

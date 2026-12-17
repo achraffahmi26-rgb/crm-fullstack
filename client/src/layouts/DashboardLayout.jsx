@@ -711,13 +711,13 @@ function Sidebar({ isOpen, navItems, onClose }) {
         onClick={onClose}
       />
       <aside
-        className={`fixed inset-y-0 left-0 z-40 flex w-56 max-w-[85vw] flex-col overflow-y-auto border-r border-crm-line bg-white transition-transform lg:fixed lg:h-screen lg:max-w-none lg:translate-x-0 ${
+        className={`fixed inset-y-0 left-0 z-40 flex w-56 max-w-[85vw] flex-col overflow-y-auto border-r border-emerald-900 bg-gradient-to-b from-[#062e24] via-[#07402f] to-[#041f18] shadow-2xl transition-transform lg:fixed lg:h-screen lg:max-w-none lg:translate-x-0 ${
           isOpen ? 'translate-x-0' : '-translate-x-full'
         }`}
       >
-        <div className="flex h-11 items-center justify-between border-b border-crm-line px-3">
-          <BrandLogo className="h-7 w-7" textClassName="text-sm leading-tight" />
-          <button className="rounded-md p-2 text-crm-muted hover:bg-crm-surface lg:hidden" onClick={onClose} type="button">
+        <div className="flex h-14 items-center justify-between border-b border-white/10 px-3">
+          <BrandLogo className="h-8 w-8 rounded-lg bg-white/10 p-1" dark textClassName="text-sm leading-tight" />
+          <button className="rounded-md p-2 text-emerald-100 hover:bg-white/10 lg:hidden" onClick={onClose} type="button">
             <X size={18} />
           </button>
         </div>
@@ -729,10 +729,10 @@ function Sidebar({ isOpen, navItems, onClose }) {
             return (
               <NavLink
                 className={({ isActive }) =>
-                  `flex items-center gap-2 rounded-md px-2 py-1.5 text-[13px] font-medium transition ${
+                  `flex items-center gap-2 rounded-lg px-2.5 py-2 text-[13px] font-medium transition ${
                     isActive
-                      ? 'bg-orange-50 text-crm-orange'
-                      : 'text-crm-muted hover:bg-crm-surface hover:text-crm-ink'
+                      ? 'bg-lime-400 font-semibold text-emerald-950 shadow-lime'
+                      : 'text-emerald-100/70 hover:bg-white/10 hover:text-white'
                   }`
                 }
                 key={item.label}

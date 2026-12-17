@@ -22,6 +22,7 @@ CRM Full-Stack is a customer relationship management application built with Reac
 - Dashboard and reports show global Admin data or Employee "My" scoped data.
 - Notifications center, invoice export, and invoice printing.
 - Responsive SaaS-style UI with compact dashboard and table interactions.
+- Visual identity: deep emerald (`#062e24` / `#047857`) with a lime accent (`#a3e635`) — dark emerald sidebar and landing hero, lime active states and calls to action.
 
 ## Current Access Model
 
@@ -36,22 +37,24 @@ CRM Full-Stack is a customer relationship management application built with Reac
 
 ## Screenshots
 
-![Landing page without public registration](screenshots/landing.png)
-![Login page for internal users](screenshots/login.png)
-![Admin dashboard with global CRM stats](screenshots/dashboard.png)
-![Companies module](screenshots/companies.png)
-![Customers CRM records](screenshots/customers.png)
+![Landing page](docs/screenshots/landing.png)
+![Login page for internal users](docs/screenshots/login.png)
+![Admin dashboard with global CRM stats](docs/screenshots/dashboard.png)
+![Companies module](docs/screenshots/companies.png)
+![Customers module](docs/screenshots/customers.png)
+![Tasks module](docs/screenshots/tasks.png)
+
+### More modules
+
 ![Leads module](screenshots/leads.png)
-![Admin product management](screenshots/products.png)
+![Products module](screenshots/products.png)
 ![Orders module](screenshots/orders.png)
 ![Invoices module](screenshots/invoices.png)
 ![Payments module](screenshots/payments.png)
-![Tasks module](screenshots/tasks.png)
-![Reports with scoped analytics](screenshots/reports.png)
-![Admin Users management](screenshots/users.png)
-![Employee scoped dashboard](screenshots/employee-dashboard.png)
-![Employee read-only products](screenshots/employee-products.png)
-![Access Denied for Employee on Users](screenshots/access-denied.png)
+![Reports module](screenshots/reports.png)
+![Users module (Admin only)](screenshots/users.png)
+![Employee dashboard with scoped data](screenshots/employee-dashboard.png)
+![Access denied page](screenshots/access-denied.png)
 
 ## Tech Stack
 

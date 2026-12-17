@@ -28,6 +28,11 @@ axiosClient.interceptors.response.use(
       sessionStorage.removeItem(USER_KEY);
       localStorage.removeItem(TOKEN_KEY);
       localStorage.removeItem(USER_KEY);
+      // Session expired/invalid: leave protected pages instead of
+      // leaving the user on a stale screen with failing requests.
+      if (window.location.pathname !== '/login') {
+        window.location.assign('/login');
+      }
     }
 
     return Promise.reject(error);
