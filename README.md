@@ -22,7 +22,7 @@ CRM Full-Stack is a customer relationship management application built with Reac
 - Dashboard and reports show global Admin data or Employee "My" scoped data.
 - Notifications center, invoice export, and invoice printing.
 - Responsive SaaS-style UI with compact dashboard and table interactions.
-- Visual identity: deep emerald (`#062e24` / `#047857`) with a lime accent (`#a3e635`) — dark emerald sidebar and landing hero, lime active states and calls to action.
+- Visual identity: original orange (`#ff5c35` / `#e04826`) on white and light surface (`#f6f9fc`), with ink (`#213343`), muted (`#516f90`), and line (`#dbe4ed`) — white sidebar, auth, and landing pages with orange active states and calls to action.
 
 ## Current Access Model
 
@@ -39,21 +39,15 @@ CRM Full-Stack is a customer relationship management application built with Reac
 
 | **Landing page** | **Login page for internal users** |
 | --- | --- |
-| <img src="docs/screenshots/landing.png" alt="Landing page" width="430"> | <img src="docs/screenshots/login.png" alt="Login page for internal users" width="430"> |
+| <img src="screenshots/landing.png" alt="Landing page" width="430"> | <img src="screenshots/login.png" alt="Login page for internal users" width="430"> |
 
 | **Admin dashboard with global CRM stats** | **Companies module** |
 | --- | --- |
-| <img src="docs/screenshots/dashboard.png" alt="Admin dashboard with global CRM stats" width="430"> | <img src="docs/screenshots/companies.png" alt="Companies module" width="430"> |
+| <img src="screenshots/dashboard.png" alt="Admin dashboard with global CRM stats" width="430"> | <img src="screenshots/companies.png" alt="Companies module" width="430"> |
 
 | **Customers module** | **Tasks module** |
 | --- | --- |
-| <img src="docs/screenshots/customers.png" alt="Customers module" width="430"> | <img src="docs/screenshots/tasks.png" alt="Tasks module" width="430"> |
-
-
-### More modules
-
-_Captures récentes dans `docs/screenshots/`, captures des autres modules
-dans `screenshots/` (dossier historique conservé)._
+| <img src="screenshots/customers.png" alt="Customers module" width="430"> | <img src="screenshots/tasks.png" alt="Tasks module" width="430"> |
 
 | **Leads module** | **Products module** |
 | --- | --- |
@@ -71,10 +65,9 @@ dans `screenshots/` (dossier historique conservé)._
 | --- | --- |
 | <img src="screenshots/users.png" alt="Users module (Admin only)" width="430"> | <img src="screenshots/employee-dashboard.png" alt="Employee dashboard with scoped data" width="430"> |
 
-| **Access denied page** |
-| --- |
-| <img src="screenshots/access-denied.png" alt="Access denied page" width="430"> |
-
+| **Employee products view** | **Access denied page** |
+| --- | --- |
+| <img src="screenshots/employee-products.png" alt="Employee products view" width="430"> | <img src="screenshots/access-denied.png" alt="Access denied page" width="430"> |
 
 ## Tech Stack
 

@@ -79,39 +79,39 @@ function Landing() {
         </nav>
       </header>
 
-      <section className="border-b border-emerald-900 bg-gradient-to-br from-[#062e24] via-[#07402f] to-[#0a4a33] text-white">
+      <section className="border-b border-crm-line bg-crm-surface">
         <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 lg:grid-cols-[0.94fr_1.06fr] lg:px-8 xl:py-12">
           <div className="flex flex-col justify-center">
-            <div className="mb-4 inline-flex w-fit items-center gap-2 rounded-full border border-lime-300/40 bg-white/10 px-3 py-1 text-xs font-semibold text-lime-300 shadow-sm">
+            <div className="mb-4 inline-flex w-fit items-center gap-2 rounded-full border border-orange-100 bg-white px-3 py-1 text-xs font-semibold text-crm-orange shadow-sm">
               <Sparkles size={15} />
               Internal CRM for controlled sales operations
             </div>
-            <h1 className="max-w-3xl text-3xl font-semibold leading-[1.15] text-white sm:text-4xl lg:text-[46px] lg:leading-[1.12]">
+            <h1 className="max-w-3xl text-3xl font-semibold leading-tight text-crm-ink sm:text-4xl lg:text-[46px]">
               Run customers, sales, billing, and reporting from one focused CRM.
             </h1>
-            <p className="mt-4 max-w-2xl text-sm leading-6 text-emerald-100/85 sm:text-[15px]">
+            <p className="mt-4 max-w-2xl text-sm leading-6 text-crm-muted sm:text-[15px]">
               A professional internal workspace for admin-managed teams: customers and companies, leads, products, orders, invoices, payments, tasks, dashboards, and reports.
             </p>
 
             <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:items-center">
               <Link
-                className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-lime-400 px-5 text-sm font-bold text-emerald-950 shadow-lime transition hover:bg-lime-300"
+                className="inline-flex h-10 items-center justify-center gap-2 rounded-md bg-crm-orange px-4 text-sm font-semibold text-white shadow-sm transition hover:bg-crm-orangeDark"
                 to="/login"
               >
                 Open CRM
                 <ArrowRight size={17} />
               </Link>
-              <div className="flex items-center gap-2 text-[13px] font-medium text-emerald-100/85">
-                <CheckCircle2 className="text-lime-300" size={17} />
+              <div className="flex items-center gap-2 text-[13px] font-medium text-crm-muted">
+                <CheckCircle2 className="text-crm-orange" size={17} />
                 Secure access for internal users only
               </div>
             </div>
 
             <div className="mt-7 grid max-w-xl gap-2.5 sm:grid-cols-3">
               {stats.map((item) => (
-                <div className="rounded-xl border border-white/15 bg-white/10 p-3 shadow-sm backdrop-blur" key={item.label}>
-                  <p className="text-xl font-semibold text-lime-300">{item.value}</p>
-                  <p className="mt-1 text-xs font-medium text-emerald-100/75">{item.label}</p>
+                <div className="rounded-lg border border-crm-line bg-white p-3 shadow-sm" key={item.label}>
+                  <p className="text-xl font-semibold text-crm-ink">{item.value}</p>
+                  <p className="mt-1 text-xs font-medium text-crm-muted">{item.label}</p>
                 </div>
               ))}
             </div>

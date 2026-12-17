@@ -29,7 +29,7 @@ import {
 import axiosClient from '../api/axiosClient';
 import { useAuth } from '../hooks/useAuth';
 
-const chartColors = ['#047857', '#84cc16', '#0f766e', '#d97706', '#65a30d', '#dc2626'];
+const chartColors = ['#ff5c35', '#0ea5e9', '#10b981', '#f59e0b', '#8b5cf6', '#ef4444'];
 
 function formatNumber(value) {
   return new Intl.NumberFormat('en-US').format(Number(value || 0));
@@ -208,7 +208,7 @@ function Reports() {
                   <XAxis axisLine={false} dataKey="label" tickLine={false} />
                   <YAxis axisLine={false} tickFormatter={formatNumber} tickLine={false} width={72} />
                   <Tooltip formatter={(value) => formatMoney(value)} />
-                  <Bar dataKey="revenue" fill="#047857" radius={[6, 6, 0, 0]} />
+                  <Bar dataKey="revenue" fill="#ff5c35" radius={[6, 6, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             )}

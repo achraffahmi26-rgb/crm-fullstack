@@ -189,7 +189,7 @@ function buildPrintableHtml(document) {
           @page { size: A4; margin: 18mm; }
           * { box-sizing: border-box; }
           body { color: #213343; font-family: Inter, Arial, sans-serif; margin: 0; }
-          .header { align-items: center; background: #047857; color: white; display: flex; justify-content: space-between; padding: 22px 28px; }
+          .header { align-items: center; background: #ff5c35; color: white; display: flex; justify-content: space-between; padding: 22px 28px; }
           .brand { font-size: 24px; font-weight: 800; }
           .title { font-size: 30px; font-weight: 800; }
           .grid { display: grid; gap: 24px; grid-template-columns: 1fr 1fr; margin-top: 28px; }
@@ -197,14 +197,14 @@ function buildPrintableHtml(document) {
           .brand-block { align-items: center; display: flex; gap: 12px; }
           .brand-logo { height: 48px; object-fit: contain; width: 48px; }
           .logo { height: 58px; object-fit: contain; width: 92px; }
-          h2 { color: #047857; font-size: 13px; letter-spacing: .08em; margin: 0 0 12px; text-transform: uppercase; }
+          h2 { color: #ff5c35; font-size: 13px; letter-spacing: .08em; margin: 0 0 12px; text-transform: uppercase; }
           p { margin: 4px 0; }
           table { border-collapse: collapse; margin-top: 30px; width: 100%; }
           th { background: #213343; color: white; font-size: 12px; padding: 12px; text-align: left; }
           td { border-bottom: 1px solid #dbe4ed; padding: 12px; }
           .total { margin-left: auto; margin-top: 26px; width: 280px; }
           .total-row { align-items: center; display: flex; justify-content: space-between; padding: 10px 0; }
-          .amount { color: #047857; font-size: 22px; font-weight: 800; }
+          .amount { color: #ff5c35; font-size: 22px; font-weight: 800; }
           .footer { border-top: 1px solid #dbe4ed; color: #516f90; font-size: 12px; margin-top: 56px; padding-top: 18px; }
         </style>
       </head>

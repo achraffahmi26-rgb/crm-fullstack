@@ -13,7 +13,7 @@ function getLogoTarget(pathname, isAuthenticated) {
   return '/';
 }
 
-function BrandLogo({ className = 'h-10 w-10', dark = false, showText = true, textClassName = '' }) {
+function BrandLogo({ className = 'h-10 w-10', showText = true, textClassName = '' }) {
   const { isAuthenticated } = useAuth();
   const { pathname } = useLocation();
   const target = getLogoTarget(pathname, isAuthenticated);
@@ -31,8 +31,8 @@ function BrandLogo({ className = 'h-10 w-10', dark = false, showText = true, tex
       />
       {showText ? (
         <div className={textClassName}>
-          <p className={`font-semibold ${dark ? 'text-white' : 'text-crm-ink'}`}>CRM</p>
-          <p className={`text-xs ${dark ? 'text-lime-300' : 'text-crm-muted'}`}>by Fahmi</p>
+          <p className="font-semibold text-crm-ink">CRM</p>
+          <p className="text-xs text-crm-muted">by Fahmi</p>
         </div>
       ) : null}
     </Link>

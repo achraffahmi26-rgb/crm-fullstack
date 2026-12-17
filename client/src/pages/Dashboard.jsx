@@ -33,7 +33,7 @@ import {
 import axiosClient from '../api/axiosClient';
 import { useAuth } from '../hooks/useAuth';
 
-const chartColors = ['#047857', '#84cc16', '#0f766e', '#d97706', '#65a30d', '#dc2626'];
+const chartColors = ['#ff5c35', '#0ea5e9', '#10b981', '#f59e0b', '#8b5cf6', '#ef4444'];
 
 function formatNumber(value) {
   return new Intl.NumberFormat('en-US').format(Number(value || 0));
@@ -335,15 +335,15 @@ function Dashboard() {
                 <AreaChart data={revenueData} margin={{ bottom: 8, left: 0, right: 10, top: 10 }}>
                   <defs>
                     <linearGradient id="revenueFill" x1="0" x2="0" y1="0" y2="1">
-                      <stop offset="5%" stopColor="#047857" stopOpacity={0.34} />
-                      <stop offset="95%" stopColor="#047857" stopOpacity={0.02} />
+                      <stop offset="5%" stopColor="#ff5c35" stopOpacity={0.34} />
+                      <stop offset="95%" stopColor="#ff5c35" stopOpacity={0.02} />
                     </linearGradient>
                   </defs>
                   <CartesianGrid stroke="#edf2f7" vertical={false} />
                   <XAxis axisLine={false} dataKey="label" tickLine={false} />
                   <YAxis axisLine={false} tickFormatter={formatNumber} tickLine={false} width={72} />
                   <Tooltip formatter={(value) => formatMoney(value)} labelStyle={{ color: '#213343' }} />
-                  <Area dataKey="revenue" fill="url(#revenueFill)" stroke="#047857" strokeWidth={3} type="monotone" />
+                  <Area dataKey="revenue" fill="url(#revenueFill)" stroke="#ff5c35" strokeWidth={3} type="monotone" />
                 </AreaChart>
               </ResponsiveContainer>
             )}
