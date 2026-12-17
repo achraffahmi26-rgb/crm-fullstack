@@ -100,7 +100,6 @@ Backend:
 |   |   `-- images/
 |   |-- src/
 |   |   |-- api/
-|   |   |-- assets/
 |   |   |-- components/
 |   |   |-- context/
 |   |   |-- hooks/
